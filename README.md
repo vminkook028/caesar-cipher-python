@@ -17,5 +17,5 @@ This project implements Caesar Cipher encryption and decryption using Python.
 - Python
 
 ## 👨‍💻 Author
-Prajapati Amisha 
+Prajapati Amisha A.
 
