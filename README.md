@@ -16,9 +16,6 @@ This project implements Caesar Cipher encryption and decryption using Python.
 ## 📌 Technologies Used
 - Python
 
-## Example Image
-<img width="940" height="940" alt="image" src="https://github.com/user-attachments/assets/d8e5d04a-b2b0-4617-9a70-2c85e689e47d" /
-
 ## 👨‍💻 Author
 Prajapati Amisha A.
 
